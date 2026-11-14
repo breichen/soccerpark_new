@@ -1,6 +1,6 @@
 # Hält das kostenlose Supabase-Projekt pcrxhufbazkfsjgezzui aktiv: Supabase pausiert
-# Free-Projekte nach rund einer Woche ohne Datenbankaktivität. Einmal täglich
-# wird eine Zeile gelesen; das zählt als Aktivität.
+# Free-Projekte nach rund einer Woche ohne Datenbankaktivität. Viermal täglich
+# wird je eine Zeile aus zwei Tabellen gelesen; das zählt als Aktivität.
 #
 # Benötigtes Secret (Settings -> Secrets and variables -> Actions):
 #   SUPABASE_ANON_KEY = der öffentliche anon-Key aus lib/utils/supabase_config.dart
@@ -8,19 +8,22 @@
 name: Supabase wach halten
 on:
   schedule:
-    - cron: "17 6 * * *"   # täglich, Uhrzeit in UTC
+    - cron: "17 */6 * * *"   # viermal täglich (alle 6 Stunden, UTC): Supabase will "ein paar Anfragen pro Tag"
   workflow_dispatch:         # zum Testen: Actions -> Run workflow
 
 jobs:
   ping:
     runs-on: ubuntu-latest
     steps:
-      - name: Eine Zeile aus news lesen
+      - name: Je eine Zeile aus news und online_highscores lesen
         env:
           KEY: ${{ secrets.SUPABASE_ANON_KEY }}
         run: |
           if [ -z "$KEY" ]; then echo "Secret SUPABASE_ANON_KEY fehlt"; exit 1; fi
-          curl -fsS --retry 3 --retry-delay 10 \
-            "https://pcrxhufbazkfsjgezzui.supabase.co/rest/v1/news?select=*&limit=1" \
-            -H "apikey: $KEY" -H "Authorization: Bearer $KEY" > /dev/null
+          for table in news online_highscores; do
+            curl -fsS --retry 3 --retry-delay 10 \
+              "https://pcrxhufbazkfsjgezzui.supabase.co/rest/v1/$table?select=*&limit=1" \
+              -H "apikey: $KEY" -H "Authorization: Bearer $KEY" > /dev/null
+            echo "$table OK"
+          done
           echo "OK"
