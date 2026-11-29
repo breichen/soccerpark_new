@@ -14,6 +14,7 @@ import './rulespage.dart';
 import '../widgets/dropdown.dart' show dropdownChipColor;
 import '../widgets/footer.dart';
 import '../widgets/header.dart';
+import '../widgets/installprompt.dart';
 import '../widgets/space.dart';
 import '../widgets/appbar.dart';
 import './roundpage.dart';
@@ -157,6 +158,8 @@ class _MainPageState extends State<MainPage> {
                       title: loc.newRound,
                       onTap: () => open(NewRoundPage(), refresh: true),
                     ),
+                  // Nur in der Web-Version im Browser: Hinweis zum Installieren.
+                  const InstallPromptCard(),
                   if (news.isNotEmpty) ...[
                     Space(14),
                     getNewsCard(loc),

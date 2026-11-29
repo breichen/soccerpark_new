@@ -487,5 +487,14 @@
     "news_load_error": "Couldn't load the news. Please check your internet connection.",
     "news_outdated": "This post is no longer available.",
     "news_more": "Learn more",
-    "news_view": "View"
+    "news_view": "View",
+    "install_title": "Install the app",
+    "install_text": "Add the Soccerpark app to your home screen: it starts faster and works like a regular app.",
+    "install_button": "Install",
+    "install_later": "Later",
+    "install_done": "App installed – you'll find it on your home screen.",
+    "install_ios_safari": "Tap “Share” at the bottom (the square with the arrow pointing up), then “Add to Home Screen”.",
+    "install_ios_other": "Best open this page in Safari. Tap “Share” (the square with the arrow pointing up), then “Add to Home Screen”.",
+    "install_menu": "Open the browser menu (⋮) and choose “Install app” or “Add to Home screen”.",
+    "settings_install_info": "Add it to your home screen so it starts like an app."
 }

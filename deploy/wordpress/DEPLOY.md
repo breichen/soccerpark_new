@@ -9,6 +9,14 @@ Target address: https://www.soccerpark.at/app/
   Self-hosted WordPress is fine. WordPress.com plans that block custom file
   uploads are not.
 
+## Raidboxes (current host of soccerpark.at)
+- Access: get added as **Box Admin** in the Raidboxes dashboard; SFTP data is in the Box overview → SFTP.
+- Upload with FileZilla/WinSCP (SFTP). The `app` folder goes **next to** `wp-content` (same level as `wp-config.php`).
+- Raidboxes runs **nginx**: the `.htaccess` has no effect. That is fine — static files are served directly
+  with ETag/Last-Modified and no long cache. A caching rule "Site-URL `^/app/` (Regex), do not cache"
+  exists in the Box settings as an extra safeguard.
+- After an upload: purge the cache in the Raidboxes dashboard.
+
 ## Build
     flutter pub get
     flutter build web --release --base-href /app/

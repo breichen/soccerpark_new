@@ -1153,6 +1153,33 @@ class AppLocalizationsDe extends AppLocalizations {
   String get notif_prompt_no => 'Nein danke';
 
   @override
+  String get install_title => 'App installieren';
+
+  @override
+  String get install_text => 'Hol dir die Soccerpark-App auf den Startbildschirm: Sie startet schneller und funktioniert wie eine normale App.';
+
+  @override
+  String get install_button => 'Installieren';
+
+  @override
+  String get install_later => 'Später';
+
+  @override
+  String get install_done => 'App installiert – du findest sie auf deinem Startbildschirm.';
+
+  @override
+  String get install_ios_safari => 'Tippe unten auf „Teilen“ (das Quadrat mit dem Pfeil nach oben) und dann auf „Zum Home-Bildschirm“.';
+
+  @override
+  String get install_ios_other => 'Öffne diese Seite am besten in Safari. Tippe dort auf „Teilen“ (das Quadrat mit dem Pfeil nach oben) und dann auf „Zum Home-Bildschirm“.';
+
+  @override
+  String get install_menu => 'Öffne das Browsermenü (⋮) und wähle „App installieren“ oder „Zum Startbildschirm hinzufügen“.';
+
+  @override
+  String get settings_install_info => 'Auf den Startbildschirm legen, damit sie wie eine App startet.';
+
+  @override
   String get notif_prompt_ios => 'Auf dem iPhone kannst du Mitteilungen erhalten, wenn du die App über „Teilen → Zum Home-Bildschirm“ installierst.';
 
   @override

@@ -8,6 +8,7 @@ import '../main.dart';
 import '../widgets/appbar.dart';
 import '../widgets/footer.dart' show VenueContact;
 import '../widgets/header.dart';
+import '../widgets/installprompt.dart';
 import '../widgets/space.dart';
 import '../utils/data.dart';
 import '../utils/flags.dart';
@@ -146,6 +147,12 @@ class _SettingsPageState extends State<SettingsPage> {
                         },
                       ),
                     ]),
+                    if (installHelpRelevant()) ...[
+                      Space(20),
+                      sectionTitle(l.install_title),
+                      Space(8),
+                      card([getInstallRow(l)]),
+                    ],
                     if (kIsWeb) ...[
                       Space(20),
                       sectionTitle(l.settings_notifications),
@@ -156,6 +163,38 @@ class _SettingsPageState extends State<SettingsPage> {
           Space(24),
         ]));
   }
+
+  /// Web-App im Browser: „Installieren“ (direkt oder mit Anleitung).
+  Widget getInstallRow(AppLocalizations l) => Material(
+      color: Colors.white,
+      child: Padding(
+          padding: EdgeInsets.fromLTRB(10, 10, 12, 10),
+          child: Row(children: [
+            Container(
+                width: 36,
+                height: 36,
+                decoration: BoxDecoration(
+                    color: dropdownChipColor,
+                    borderRadius: BorderRadius.circular(8)),
+                child: Icon(Icons.install_mobile, color: maincolor, size: 20)),
+            SpaceH(12),
+            Expanded(
+                child: Text(l.settings_install_info,
+                    style: GoogleFonts.lato(color: Colors.grey[600], fontSize: 12))),
+            SpaceH(8),
+            FilledButton(
+                style: FilledButton.styleFrom(
+                    backgroundColor: maincolor,
+                    shape: RoundedRectangleBorder(
+                        borderRadius: BorderRadius.circular(10))),
+                onPressed: () async {
+                  await startInstall(context);
+                  if (mounted) setState(() {});
+                },
+                child: Text(l.install_button,
+                    style: GoogleFonts.lato(
+                        color: Colors.white, fontWeight: FontWeight.bold))),
+          ])));
 
   /// Mitteilungen im Web: Status und ggf. "Aktivieren".
   Widget getPushRow(AppLocalizations l) {

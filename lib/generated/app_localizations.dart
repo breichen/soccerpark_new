@@ -2222,6 +2222,60 @@ abstract class AppLocalizations {
   /// **'Nein danke'**
   String get notif_prompt_no;
 
+  /// No description provided for @install_title.
+  ///
+  /// In de, this message translates to:
+  /// **'App installieren'**
+  String get install_title;
+
+  /// No description provided for @install_text.
+  ///
+  /// In de, this message translates to:
+  /// **'Hol dir die Soccerpark-App auf den Startbildschirm: Sie startet schneller und funktioniert wie eine normale App.'**
+  String get install_text;
+
+  /// No description provided for @install_button.
+  ///
+  /// In de, this message translates to:
+  /// **'Installieren'**
+  String get install_button;
+
+  /// No description provided for @install_later.
+  ///
+  /// In de, this message translates to:
+  /// **'Später'**
+  String get install_later;
+
+  /// No description provided for @install_done.
+  ///
+  /// In de, this message translates to:
+  /// **'App installiert – du findest sie auf deinem Startbildschirm.'**
+  String get install_done;
+
+  /// No description provided for @install_ios_safari.
+  ///
+  /// In de, this message translates to:
+  /// **'Tippe unten auf „Teilen“ (das Quadrat mit dem Pfeil nach oben) und dann auf „Zum Home-Bildschirm“.'**
+  String get install_ios_safari;
+
+  /// No description provided for @install_ios_other.
+  ///
+  /// In de, this message translates to:
+  /// **'Öffne diese Seite am besten in Safari. Tippe dort auf „Teilen“ (das Quadrat mit dem Pfeil nach oben) und dann auf „Zum Home-Bildschirm“.'**
+  String get install_ios_other;
+
+  /// No description provided for @install_menu.
+  ///
+  /// In de, this message translates to:
+  /// **'Öffne das Browsermenü (⋮) und wähle „App installieren“ oder „Zum Startbildschirm hinzufügen“.'**
+  String get install_menu;
+
+  /// No description provided for @settings_install_info.
+  ///
+  /// In de, this message translates to:
+  /// **'Auf den Startbildschirm legen, damit sie wie eine App startet.'**
+  String get settings_install_info;
+
   /// No description provided for @notif_prompt_ios.
   ///
   /// In de, this message translates to:

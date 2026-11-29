@@ -1144,6 +1144,33 @@ class AppLocalizationsEn extends AppLocalizations {
   String get notif_prompt_no => 'No thanks';
 
   @override
+  String get install_title => 'Install the app';
+
+  @override
+  String get install_text => 'Add the Soccerpark app to your home screen: it starts faster and works like a regular app.';
+
+  @override
+  String get install_button => 'Install';
+
+  @override
+  String get install_later => 'Later';
+
+  @override
+  String get install_done => 'App installed – you\'ll find it on your home screen.';
+
+  @override
+  String get install_ios_safari => 'Tap “Share” at the bottom (the square with the arrow pointing up), then “Add to Home Screen”.';
+
+  @override
+  String get install_ios_other => 'Best open this page in Safari. Tap “Share” (the square with the arrow pointing up), then “Add to Home Screen”.';
+
+  @override
+  String get install_menu => 'Open the browser menu (⋮) and choose “Install app” or “Add to Home screen”.';
+
+  @override
+  String get settings_install_info => 'Add it to your home screen so it starts like an app.';
+
+  @override
   String get notif_prompt_ios => 'On iPhone you can get notifications after installing the app via Share → Add to Home Screen.';
 
   @override

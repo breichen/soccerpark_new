@@ -384,5 +384,14 @@
     "news_load_error": "Neuigkeiten konnten nicht geladen werden. Bitte Internetverbindung prüfen.",
     "news_outdated": "Dieser Beitrag ist nicht mehr aktuell.",
     "news_more": "Mehr erfahren",
-    "news_view": "Ansehen"
+    "news_view": "Ansehen",
+    "install_title": "App installieren",
+    "install_text": "Hol dir die Soccerpark-App auf den Startbildschirm: Sie startet schneller und funktioniert wie eine normale App.",
+    "install_button": "Installieren",
+    "install_later": "Später",
+    "install_done": "App installiert – du findest sie auf deinem Startbildschirm.",
+    "install_ios_safari": "Tippe unten auf „Teilen“ (das Quadrat mit dem Pfeil nach oben) und dann auf „Zum Home-Bildschirm“.",
+    "install_ios_other": "Öffne diese Seite am besten in Safari. Tippe dort auf „Teilen“ (das Quadrat mit dem Pfeil nach oben) und dann auf „Zum Home-Bildschirm“.",
+    "install_menu": "Öffne das Browsermenü (⋮) und wähle „App installieren“ oder „Zum Startbildschirm hinzufügen“.",
+    "settings_install_info": "Auf den Startbildschirm legen, damit sie wie eine App startet."
 }
