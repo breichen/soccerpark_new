@@ -1,0 +1,103 @@
+<!-- Soccerpark-App: Baustein für ein Elementor-„HTML“-Widget.
+     Alles ist unter .sp-app gekapselt, damit das Theme nicht verändert wird. -->
+<style>
+  .sp-app { --sp-green: #005005; --sp-green-dark: #003300; --sp-soft: #eaf3ea;
+    font-family: inherit; color: #1f2a1f; max-width: 1040px; margin: 0 auto; line-height: 1.55; }
+  .sp-app * { box-sizing: border-box; }
+  .sp-app a { text-decoration: none; }
+
+  .sp-hero { display: flex; gap: 28px; align-items: center; flex-wrap: wrap;
+    background: linear-gradient(135deg, var(--sp-green) 0%, var(--sp-green-dark) 100%);
+    color: #fff; border-radius: 22px; padding: 36px 32px; }
+  .sp-hero img { width: 112px; height: 112px; border-radius: 26px; flex: none;
+    box-shadow: 0 10px 30px rgba(0,0,0,.35); background: #fff; }
+  .sp-hero-text { flex: 1 1 320px; }
+  .sp-hero h2 { color: #fff; margin: 0 0 8px; font-size: clamp(26px, 4vw, 38px); line-height: 1.15; }
+  .sp-hero p { margin: 0 0 20px; font-size: 17px; color: rgba(255,255,255,.9); }
+
+  .sp-buttons { display: flex; gap: 12px; flex-wrap: wrap; }
+  .sp-btn { display: inline-flex; align-items: center; gap: 10px; padding: 13px 22px;
+    border-radius: 12px; font-weight: 700; font-size: 16px; transition: transform .15s, box-shadow .15s; }
+  .sp-btn:hover { transform: translateY(-1px); box-shadow: 0 6px 18px rgba(0,0,0,.25); }
+  .sp-btn svg { width: 20px; height: 20px; flex: none; }
+  .sp-btn-primary { background: #fff; color: var(--sp-green) !important; }
+  .sp-btn-secondary { background: rgba(255,255,255,.14); color: #fff !important;
+    border: 1px solid rgba(255,255,255,.45); }
+
+  .sp-section { margin-top: 44px; }
+  .sp-section h3 { font-size: 24px; margin: 0 0 18px; color: var(--sp-green); }
+
+  .sp-features { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 14px; }
+  .sp-feature { background: #fff; border: 1px solid #dfe8df; border-radius: 16px; padding: 18px; }
+  .sp-feature .sp-ico { width: 40px; height: 40px; border-radius: 10px; background: var(--sp-soft);
+    display: flex; align-items: center; justify-content: center; font-size: 21px; margin-bottom: 10px; }
+  .sp-feature strong { display: block; font-size: 16px; margin-bottom: 4px; }
+  .sp-feature span { font-size: 14px; color: #4a564a; }
+
+  .sp-install { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
+  .sp-card { background: var(--sp-soft); border-radius: 16px; padding: 20px 22px; }
+  .sp-card h4 { margin: 0 0 10px; font-size: 18px; color: var(--sp-green-dark); }
+  .sp-card ol { margin: 0; padding-left: 20px; }
+  .sp-card li { margin: 4px 0; }
+  .sp-note { margin-top: 14px; font-size: 14px; color: #5b665b; }
+
+  @media (max-width: 600px) {
+    .sp-hero { padding: 26px 20px; text-align: center; justify-content: center; }
+    .sp-buttons { justify-content: center; }
+    .sp-btn { width: 100%; justify-content: center; }
+  }
+</style>
+
+<div class="sp-app">
+  <div class="sp-hero">
+    <img src="https://www.soccerpark.at/app/icons/Icon-192.png" alt="Soccerpark-App">
+    <div class="sp-hero-text">
+      <h2>Die Soccerpark-App</h2>
+      <p>Deine digitale Scorekarte für den Soccerpark: Spieler eintragen, Bahn für Bahn mitzählen und am Ende sehen, wer gewonnen hat.</p>
+      <div class="sp-buttons">
+        <a class="sp-btn sp-btn-primary" href="https://www.soccerpark.at/app/">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>
+          App im Browser öffnen
+        </a>
+        <a class="sp-btn sp-btn-secondary" href="https://play.google.com/store/apps/details?id=com.soccerpark.austria" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 3.5v17a.9.9 0 0 0 1.4.8l14.3-8.5a.9.9 0 0 0 0-1.6L5.4 2.7A.9.9 0 0 0 4 3.5Z"/></svg>
+          Bei Google Play laden
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <div class="sp-section">
+    <h3>Das kann die App</h3>
+    <div class="sp-features">
+      <div class="sp-feature"><div class="sp-ico">⚽</div><strong>Runde spielen</strong><span>Mitspieler anlegen und die Schüsse jeder Bahn bequem eintragen – die App rechnet mit.</span></div>
+      <div class="sp-feature"><div class="sp-ico">🏆</div><strong>Ergebnisse &amp; Bestenliste</strong><span>Am Ende siehst du die Platzierung, und deine besten Runden landen in der Bestenliste.</span></div>
+      <div class="sp-feature"><div class="sp-ico">📖</div><strong>Anleitung &amp; Bahnen</strong><span>Spielregeln mit Video, Platzordnung und eine Übersicht aller Bahnen.</span></div>
+      <div class="sp-feature"><div class="sp-ico">🕘</div><strong>Deine Historie</strong><span>Alle gespielten Runden bleiben gespeichert – zum Nachschauen und Vergleichen.</span></div>
+      <div class="sp-feature"><div class="sp-ico">📍</div><strong>Alle drei Anlagen</strong><span>Salzburg, Wagrain-Kleinarl und Goldberg – mit Anfahrt und Kontakt.</span></div>
+      <div class="sp-feature"><div class="sp-ico">🔔</div><strong>Neuigkeiten</strong><span>Aktuelles aus dem Soccerpark, auf Wunsch auch als Mitteilung aufs Handy.</span></div>
+    </div>
+  </div>
+
+  <div class="sp-section">
+    <h3>So kommt die App aufs Handy</h3>
+    <div class="sp-install">
+      <div class="sp-card">
+        <h4>Android</h4>
+        <ol>
+          <li>Die App bei <a href="https://play.google.com/store/apps/details?id=com.soccerpark.austria" target="_blank" rel="noopener">Google Play</a> laden – oder</li>
+          <li><a href="https://www.soccerpark.at/app/">www.soccerpark.at/app/</a> in Chrome öffnen und in der App auf <strong>„Installieren“</strong> tippen.</li>
+        </ol>
+      </div>
+      <div class="sp-card">
+        <h4>iPhone</h4>
+        <ol>
+          <li><a href="https://www.soccerpark.at/app/">www.soccerpark.at/app/</a> in <strong>Safari</strong> öffnen.</li>
+          <li>Unten auf <strong>„Teilen“</strong> tippen (Quadrat mit Pfeil nach oben).</li>
+          <li><strong>„Zum Home-Bildschirm“</strong> wählen – fertig.</li>
+        </ol>
+      </div>
+    </div>
+    <p class="sp-note">Die App läuft direkt im Browser, ganz ohne App-Store. Auf den Startbildschirm gelegt, startet sie wie eine normale App.</p>
+  </div>
+</div>

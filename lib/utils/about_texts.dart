@@ -6,6 +6,8 @@
 /// Neuerungen dieser Version (bei jedem Release anpassen).
 List<String> whatsNew(String lang) => lang == 'de'
     ? [
+        'Neues, übersichtlicheres Design auf allen Seiten',
+        'Neuigkeiten der Anlage direkt im Hauptmenü',
         'Spiel um den Tages- und Monatssieg: Die besten Runden jeder Anlage kommen in die Online-Bestenliste',
         'Alle Bestenlisten auf einer Seite, mit Platz und Abstand zu Par',
         'Bei deinen Rekorden siehst du jetzt jede einzelne Bahn',
@@ -19,6 +21,8 @@ List<String> whatsNew(String lang) => lang == 'de'
         'Etwas funktioniert nicht? Unter „Über die App“ kannst du uns direkt einen Fehler melden',
       ]
     : [
+        'A fresh, clearer design on every page',
+        'News from the venue right in the main menu',
         'Play for the daily and monthly title: the best rounds at each venue make the online leaderboard',
         'All leaderboards on one page, with rank and score to par',
         'Your records now show every single hole',
